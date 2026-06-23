@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Advanced Image Gallery</title>
+    <link rel="stylesheet" href="img.css">
+</head>
+<body>
+
+
+    <div class="hero">
+        <h1>Image Gallery</h1>
+        <p>Discover over 100 beautiful images</p>
+    </div>
+
+    <!-- Top Controls -->
+    <div class="top-controls">
+
+        <input
+            type="text"
+            id="searchBox"
+            placeholder="Search images..."
+        >
+
+        <select id="category">
+            <option value="all">All Categories</option>
+            <option value="Nature">Nature</option>
+            <option value="City">City</option>
+            <option value="Animals">Animals</option>
+            <option value="Technology">Technology</option>
+            <option value="People">People</option>
+        </select>
+
+        <button id="slideBtn">
+            ▶️ Start Slideshow
+        </button>
+
+    </div>
+
+    <div class="gallery" id="gallery">
+    </div>
+
+    <!-- Lightbox -->
+
+    <div class="lightbox" id="lightbox">
+
+        <span class="close">&times;</span>
+
+        <button id="prevBtn">&#10094;</button>
+
+        <img id="lightboxImg">
+
+        <button id="nextBtn">&#10095;</button>
+
+        <div class="caption" id="caption"></div>
+
+        <div class="zoom-buttons">
+            <button id="zoomIn">+</button>
+            <button id="zoomOut">-</button>
+        </div>
+
+    </div>
+
+    <script src="img.js"></script>
+
+</body>
+</html>
